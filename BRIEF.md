@@ -1,5 +1,3 @@
-FIRST: save this entire message, exactly as written, as BRIEF.md in the current folder (C:\Users\lenovo\Desktop\Elvoro). Then follow it. Use GitHub only, never GitLab. I'm already logged in with gh as AyazKahloon. No Docker: PostgreSQL 17 is installed natively (service postgresql-x64-17), and I'll install Memurai before Phase 4, so don't block on it now. uv is installed.
-
 # Build: Studio Connector (ChatGPT, Claude & Grok app) and publish to GitHub
 
 ## Who you are and how to work
