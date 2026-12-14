@@ -27,8 +27,9 @@ dist/
 *.tsbuildinfo
 npm-debug.log*
 
-# --- Local runtime data ---
-storage/
+# --- Local runtime data (anchored: server/app/storage/ is source code) ---
+/storage/
+/server/storage/
 *.log
 celerybeat-schedule*
 celerybeat.pid
